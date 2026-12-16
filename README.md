@@ -62,13 +62,13 @@ GitHub: "ashutoshparwat30-prog" (https://github.com/ashutoshparwat30-prog)
 This project demonstrates the application of Python-based data analysis techniques to cricket statistics. It provides insights into team performance, player contributions, and match trends through data processing and visualization.
 ---
 
-## 📊 Project Visualizations
+# IPL 2025 Data Analysis
 
-### 1. Team Performance
+## Team Performance
 ![Team Performance](visualizations/team_performance.png)
 
-### 2. Top Bowlers
-![Top Bowlers](visualizations/top_bowlers.png)
+## Top 10 Run Scorers
+![Top Run Scorers](visualizations/top_10_run_scorers.png)
 
-### 3. Total Runs
-![Total Runs](visualizations/total_runs.png)
+## Top 10 Wicket Takers
+![Top Wicket Takers](visualizations/top_10_wicket_takers.png)
