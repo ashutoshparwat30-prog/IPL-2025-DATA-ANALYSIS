@@ -60,3 +60,15 @@ GitHub: "ashutoshparwat30-prog" (https://github.com/ashutoshparwat30-prog)
 ⭐ Conclusion
 
 This project demonstrates the application of Python-based data analysis techniques to cricket statistics. It provides insights into team performance, player contributions, and match trends through data processing and visualization.
+---
+
+## 📊 Project Visualizations
+
+### 1. Team Performance
+![Team Performance](visualization/team_performance.png)
+
+### 2. Top Bowlers
+![Top Bowlers](visualization/top_bowlers.png)
+
+### 3. Total Runs
+![Total Runs](visualization/total_runs.png)
