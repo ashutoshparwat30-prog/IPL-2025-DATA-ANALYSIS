@@ -65,10 +65,10 @@ This project demonstrates the application of Python-based data analysis techniqu
 ## 📊 Project Visualizations
 
 ### 1. Team Performance
-![Team Performance](visualization/team_performance.png)
+![Team Performance](visualizations/team_performance.png)
 
 ### 2. Top Bowlers
-![Top Bowlers](visualization/top_bowlers.png)
+![Top Bowlers](visualizations/top_bowlers.png)
 
 ### 3. Total Runs
-![Total Runs](visualization/total_runs.png)
+![Total Runs](visualizations/total_runs.png)
