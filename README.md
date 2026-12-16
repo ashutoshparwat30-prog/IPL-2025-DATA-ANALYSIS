@@ -65,7 +65,7 @@ This project demonstrates the application of Python-based data analysis techniqu
 # IPL 2025 Data Analysis
 
 ## Team Performance
-![Team Performance](visualizations/team_performance.png)
+![Team Performance(1)](visualizations/team_performance.png)
 
 ## Top 10 Run Scorers
 ![Top Run Scorers](visualizations/top_10_run_scorers.png)
